@@ -1,0 +1,13 @@
+{
+  "status": "active",
+  "msg_general": "النظام متوقف للصيانة الطارئة",
+  "blocked_devices": [],
+  "blocked_keys": [],
+  "ticker_notification": {
+    "show": true,
+    "text": "🔥 أهلاً بكم في نظام GTech ERP v4.1 السحابي - تم تفعيل نظام التحديثات والإشعارات بنجاح!",
+    "color": "#C9A84C",
+    "bg_color": "#071020",
+    "speed": 40
+  }
+}

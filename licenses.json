@@ -1,0 +1,23 @@
+{
+  "GTECH-1111-AAAA-2222": {
+    "company": "شركة العميل الأول للتجارة",
+    "expires": "2027-12-31",
+    "max_users": 5,
+    "blocked": false,
+    "modules": {
+      "pos": true,
+      "hr_management": true,
+      "accounting": true
+    }
+  },
+  "GTECH-3333-BBBB-4444": {
+    "company": "شركة العميل الثاني للمقاولات",
+    "expires": "2026-10-15",
+    "max_users": 2,
+    "blocked": false,
+    "modules": {
+      "pos": true,
+      "contracting": true
+    }
+  }
+}
